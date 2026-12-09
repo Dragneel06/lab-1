@@ -1,0 +1,37 @@
+Export log for : 1234.Rep
+AddingPadStyle (Default)
+AddingPadStyle P:SX63Y63D391
+AddingPadStyle P:EX98Y98D981
+AddingPadStyle P:EX59Y59D311
+AddingPadStyle P:EX79Y79D391
+AddingPadStyle P:EX98Y98D591
+AddingPadStyle P:SX79Y79D431
+AddingPadStyle P:EX59Y59D351
+AddingPadStyle P:SX59Y59D351
+AddingPadStyle P:SX79Y79D391
+Adding ViaStyle (Default)
+Adding ViaStyle V:EX50Y50D281
+Adding TextStyle (Default)
+Adding TextStyle T:H78W8
+Adding TextStyle T:H40W6
+Adding TextStyle T:H76W10
+Adding TextStyle T:H95W10
+Adding TextStyle T:H60W10
+Adding TextStyle T:H45W10
+Adding TextStyle T:H78W10
+Adding PatternDef CAN37V_1
+Adding PatternDef 3296W_1
+Adding PatternDef KRONA_KRONA(Primary)_1
+Adding PatternDef CR2477_1
+Adding PatternDef KT-27_Primary_1
+Adding PatternDef PIN2_1
+Adding PatternDef KT13_สา315ร(Primary)_1
+Adding CompDef CAN37V_1
+Adding CompDef 3296W_1
+Adding CompDef KRONA_KRONA(Primary)_1
+Adding CompDef CR2477_1
+Adding CompDef KT-27_Primary_1
+Adding CompDef PIN2_1
+Adding CompDef KT13_สา315ร(Primary)_1
+ 
+EndLog
